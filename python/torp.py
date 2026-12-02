@@ -1,4 +1,0 @@
-
-import
-def func():
-    pass
