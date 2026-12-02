@@ -1,3 +1,5 @@
+from Class import SchoolClass
+from student import Student
 classes = {
     "5А": SchoolClass("5А"),
     "5Б": SchoolClass("5Б"),
@@ -17,7 +19,7 @@ while True:
     print("2. Средний балл класса")
     print("0. Выход")
 
-    choice = input("Выберети 1, 2, 0: ")
+    choice = input("Выберите 1, 2, 0: ")
 
     if choice == "1":
         c = input("Класс: ")
